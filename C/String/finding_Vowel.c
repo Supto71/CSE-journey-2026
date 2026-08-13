@@ -2,7 +2,11 @@
 
 int main(){
 
-printf("Hello Supto");
+
+char name[];
+
+scanf("%s",&name);
 
 return 0;
+
 }
